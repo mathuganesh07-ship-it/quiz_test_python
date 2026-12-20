@@ -198,7 +198,7 @@ while True:
 
     print("\n========== PYTHON QUIZ ==========")
 
-    print("1. Start Quiz")
+    print("1. Start Quiz FOR PYHTON")
     print("2. Instructions")
     print("3. View Score")
     print("4. Exit")
